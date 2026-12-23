@@ -1,0 +1,14 @@
+{
+  "name": "درام ستيكس — المنيو",
+  "short_name": "درام ستيكس",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#ff6b00",
+  "icons": [
+    { "src": "../assets/burger.jpg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any" }
+  ]
+}
